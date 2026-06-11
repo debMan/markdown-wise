@@ -1,0 +1,33 @@
+# Source & tooling
+src/**
+test/**
+.vscode/**
+.github/**
+node_modules/**
+
+# Build config
+esbuild.js
+tsconfig.json
+vitest.config.ts
+.eslintrc*
+.eslintignore
+.prettierrc*
+.editorconfig
+.gitignore
+.gitattributes
+
+# Development artifacts
+**/*.map
+coverage/**
+.nyc_output/**
+
+# Repo docs (README.md and LICENSE are kept)
+FEATURES.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep the compiled output
+!dist/**
